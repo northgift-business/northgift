@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NorthGift ご注文</title>
+    <!-- webサイトに表示されるサイトの説明文を"text"のところに追加する -->
+    <meta name="description" content="text">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="./assets/css/sanitize.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    
+    <link rel="apple-touch-icon" sizes="180x180" href="./assets/images/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="./assets/images/favicon/favicon-16x16.png">
+    <link rel="manifest" href="./assets/images/favicon/site.webmanifest">
+</head>
+
+
+<body class="no-hero">
+    <nav class="site-header">
+        <div class="nav-container">
+            
+            <img src="./assets/images/ng-logo3.png" alt="logo">
+            <ul class="nav-links">
+                <li><a href="./index.html">トップ</a></li>
+                <li><a href="./index.html#service">サービスについて</a></li>
+                <li><a href="./order.html">注文</a></li>
+                <li><a href="./faq.html">FAQ</a></li>
+                <li><a href="https://line.me/R/ti/p/@413mfxty" target="_blank">お問い合わせ</a></li>
+            </ul>
+        </div>
+    </nav>
+    <button class="menu-toggle">☰</button>
+    <div class="mobile-menu">
+        <img src="./assets/images/ng-logo3.png" alt="logo">
+        <div class="menu-list">
+            <a href="./index.html">トップ</a>
+            <a href="./index.html#service">サービスについて</a>
+            <a href="./order.html">注文</a>
+            <a href="./faq.html">FAQ</a>
+            <a href="https://line.me/R/ti/p/@413mfxty" target="_blank">お問い合わせ</a>
+        </div>
+    </div>
+
+
+
+
+    <main>
+        <section class="order-page">
+            <div class="section-inner">
+                <div class="section-title">
+                    <div class="title-en">ORDER</div>
+                    <h1 class="title-ja">注文・見積もり依頼</h1>
+                </div>
+
+                <div class="order-all">
+                    <div class="estimate-request">
+                        <h2>お見積りのご案内</h2>
+                        <p>お見積りをご希望の方は、<br class="mobile-only">まず公式LINEからご連絡ください。</p>
+                        <a href="https://line.me/R/ti/p/@413mfxty" class="line-button">LINEで見積り依頼</a>
+                        <p>※ お見積り不要で今すぐご注文の方は、<br class="mobile-only">下記からお選びください。</p>
+                    </div>
+
+                    <div class="form-all">
+                        <div class="form-description">
+                            <h3>あなたの状況に当てはまる選択肢をお選びください</h3>
+                        </div>
+                        <div class="form-buttons">
+                            <button class="Estimate-btn" onclick="showForm('yesEstimate')">
+                                <span class="title"><span class="badge blue">安心</span> 見積もりを確認してから注文</span>
+                                <span class="desc">事前に提示したお見積り金額に同意のうえ、配送に必要な情報のみを入力して注文します。</span>
+                            </button>
+                            <button class="Estimate-btn" onclick="showForm('noEstimate')">
+                                <span class="title"><span class="badge orange">速さ</span> 見積もりなしで今すぐ注文</span>
+                                <span class="desc">価格よりスピード重視。商品情報と配送情報をまとめて入力して、そのままご注文いただけます。</span>
+                            </button>
+                        </div>
+
+                        <div class="form-box">
+                            <div id="yesEstimateForm" class="form-container">
+                                <h2>注文フォーム</h2>
+                                <p class="helper">お見積り金額に同意済みの方向け。<br class="mobile-only">配送に必要な情報をご入力ください。</p>
+                                <iframe data-tally-src="https://tally.so/embed/mD8VlR?hideTitle=1&transparentBackground=1&dynamicHeight=1" loading="lazy" width="100%" height="984" frameborder="0" marginheight="0" marginwidth="0" title="見積有　注文　"></iframe>
+                            </div>    
+                            <div id="noEstimateForm" class="form-container">
+                                <h2>注文フォーム</h2>
+                                <p class="helper">ご希望の商品と配送先情報を一括入力して、<br class="mobile-only">そのままご注文いただけます。</p>
+                                <iframe data-tally-src="https://tally.so/embed/wz9K4Z?hideTitle=1&transparentBackground=1&dynamicHeight=1" loading="lazy" width="100%" height="652" frameborder="0" marginheight="0" marginwidth="0" title="見積無　注文　"></iframe>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+               
+
+
+                
+
+
+                                <!-- tally -->
+                                <script>var d=document,w="https://tally.so/widgets/embed.js",v=function(){"undefined"!=typeof Tally?Tally.loadEmbeds():d.querySelectorAll("iframe[data-tally-src]:not([src])").forEach((function(e){e.src=e.dataset.tallySrc}))};if("undefined"!=typeof Tally)v();else if(d.querySelector('script[src="'+w+'"]')==null){var s=d.createElement("script");s.src=w,s.onload=v,s.onerror=v,d.body.appendChild(s);}</script>
+
+            </div>
+        </section>
+
+
+
+
+
+
+
+
+    </main>
+
+
+
+    <footer class="site-footer" id="footer">
+        <div class="inner-footer">
+            <div class="footer-top">
+                <!-- ロゴとコメント -->
+                <div class="footer-profile">
+                    <img src="./assets/images/ng-logo4.png" alt="NorthGift Logo" class="footer-logo mobile-no">
+                    <div>
+                        <h2>NorthGift</h2>
+                        <p class="footer-comment">
+                            NorthGiftは、「まだ誰も持っていない」を日本に届ける、北米特化の個人輸入代行サービスです。<br>
+                            現地ならではの情報とスピード感を活かし、安心・確実にお客様のもとへ商品をお届けします。
+                        </p>
+                        <!-- <h4>運営責任者</h4> -->
+                        <h3>
+                            <span class="name-label">
+                                運営責任者
+                            </span><br>
+                            八木橋冬大（Tota Yagihashi）
+                        </h3>
+                        <p>
+                            カナダのカレッジで国際輸送・関税について学んでいます。現地在住の強みを活かし、<br>
+                            個人輸入の不安や手間を減らし、より身近に北米の魅力を感じていただけるサービスを目指しています。
+                        </p>
+
+                    </div>
+                </div>
+
+                <!-- SNSリンクとお問い合わせ -->
+                <div class="footer-links">
+                    <img src="./assets/images/ng-logo4-2.png" alt="ロゴ" class="mobile-only">
+                    <div class="sns-links">
+                        <div class="footer-link-item">
+                            
+                            <a href="https://www.instagram.com/northgift_yagi/" target="_blank" aria-label="Instagram" class="sns-icon">
+                                <img src="./assets/images/instagram-logo5.svg" alt="Instagram" class="footer-icon">
+                            </a>
+                        </div>
+                        <div class="footer-link-item">
+                            
+                            <a href="https://line.me/R/ti/p/@413mfxty" target="_blank" aria-label="LINE" class="sns-icon">
+                                <img src="./assets/images/line-logo2.svg" alt="LINE" class="footer-icon">
+                            </a>
+                        </div>
+                        <div class="footer-link-item">
+
+                            <a href="https://x.com/northgift_yagi" target="_blank" aria-label="X" class="sns-icon">
+                                <img src="./assets/images/x-logo2.svg" alt="X" class="footer-icon">
+                            </a>
+                        </div>
+                        <div class="footer-link-item">
+                            
+                            <a href="https://www.threads.com/@northgift_yagi" target="_blank" aria-label="Threads" class="sns-icon">
+                                <img src="./assets/images/threads-logo2.svg" alt="Threads" class="footer-icon">
+                            </a>
+                        </div>
+                    </div>
+                        
+                     <a href="https://line.me/R/ti/p/@413mfxty" class="contact-button">
+                            お問い合わせ
+                            <img src="./assets/images/email-logo3.svg" alt="Contact" class="contact-logo">
+                     </a>
+                    
+                </div>
+            </div>
+
+            <!-- ボトム著作権 -->
+            <div class="footer-bottom">
+                <p class="copy-right">&copy; NorthGift / All rights reserved.</p>
+                <a href="./privacy-policy.html" class="privacy-policy">プライバシーポリシー</a>
+            </div>
+        </div>
+    </footer>
+
+
+
+    <script src="./assets/js/app.js"></script>
+
+</body>
